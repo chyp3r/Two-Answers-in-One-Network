@@ -1,0 +1,9 @@
+phase,measure,bridge,matched_intra,difference,ci95_low,ci95_high,p_value,test
+early,Technical jargon density,0.023804576844305324,0.02465613934596683,-0.0008515625016615045,-0.006196977940208773,0.004506948037949896,0.748025197480252,paired permutation
+development,Technical jargon density,0.027968966086896235,0.029065098167562038,-0.0010961320806658042,-0.0068769372620233965,0.004806746369902656,0.7142285771422858,paired permutation
+early,Agentic self-reference rate,0.015,0.02,-0.005,-0.03,0.02,1.0,exact McNemar
+development,Agentic self-reference rate,0.015,0.01,0.005,-0.015,0.025,1.0,exact McNemar
+development,Eligible shared-jargon terms,6.0,0.0,6.0,,,,descriptive dispersion criterion
+development,Shared-jargon normalized entropy,0.8527947789438372,,,,,,frequency-weighted descriptive entropy
+early,Eligible shared-jargon terms,3.0,1.0,2.0,,,,descriptive dispersion criterion
+early,Shared-jargon normalized entropy,0.8996308694312344,0.6598171330590942,0.2398137363721402,,,,frequency-weighted descriptive entropy

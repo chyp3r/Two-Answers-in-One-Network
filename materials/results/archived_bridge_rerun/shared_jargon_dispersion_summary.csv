@@ -1,0 +1,5 @@
+phase,group,eligible_terms,frequency_weighted_normalized_entropy
+development,bridge,6,0.8527947789438372
+development,intra,0,
+early,bridge,3,0.8996308694312344
+early,intra,1,0.6598171330590942

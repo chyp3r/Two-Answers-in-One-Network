@@ -1,0 +1,11 @@
+phase,variable,bridge_mean,intra_mean,smd
+development,log1p_raw_interaction_count,1.108262487895168,1.1051024662556839,0.004608368203587583
+development,log1p_token_count,4.155402293425189,4.151287550479796,0.0054387064323259664
+development,event_time_days,20.53557374783403,20.535447791563193,0.007045391416434145
+development,interaction_type=reply_to_comment,0.205,0.205,0.0
+development,interaction_type=reply_to_post,0.795,0.795,0.0
+early,log1p_raw_interaction_count,0.8023434547187749,0.8021434280457064,0.0006645141753364728
+early,log1p_token_count,4.04872820325717,4.05190354336187,-0.004258011925888109
+early,event_time_days,20.49474644625587,20.49473781714407,0.0022705285633506794
+early,interaction_type=reply_to_comment,0.055,0.055,0.0
+early,interaction_type=reply_to_post,0.945,0.945,0.0

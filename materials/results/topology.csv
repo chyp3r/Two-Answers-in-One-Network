@@ -1,0 +1,5 @@
+phase,population,nodes,edges,gcc_percent,density,avg_degree,diameter,avg_path_length,max_k_core,self_loops,isolates
+early,historical,20141,140288,98.72,0.000346,13.93,14,4.17,39,1603,0
+early,corrected_ABOP,20082,138466,99.01,0.000343,13.79,14,4.17,39,0,0
+development,historical,20102,437238,99.62,0.001082,43.5,10,3.16,157,6459,0
+development,corrected_ABOP,19804,419127,99.89,0.001069,42.33,9,3.15,154,0,0

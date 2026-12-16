@@ -1,0 +1,5 @@
+phase,definition,directed_edges,reciprocal_directed_edges,binary_reciprocity_percent,reply_to_post_events,reply_to_comment_events
+early,all_direct_replies,138466,10686,7.717417994309073,212775,9292
+early,top_level_post_comments_only,132640,1196,0.9016887816646562,212775,0
+development,all_direct_replies,419127,92882,22.160824761945662,993260,176895
+development,top_level_post_comments_only,361256,12926,3.578072059702815,993260,0

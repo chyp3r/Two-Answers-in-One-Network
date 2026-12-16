@@ -1,0 +1,9 @@
+phase,population,model,policy,weighted_average_path,reachable_pairs,eligible_pairs,coverage
+early,corrected_ABOP,A,historical_regularizer,1749815258.1754525,113760323,403266642,0.2820970324641927
+early,corrected_ABOP,A,positive_common_support,5.9861588482497625,10384394,403266642,0.025750689292073914
+early,corrected_ABOP,B,historical_regularizer,10.963769832426397,113760323,403266642,0.2820970324641927
+early,corrected_ABOP,B,positive_common_support,4.447587622203786,10384394,403266642,0.025750689292073914
+early,corrected_ABOP,O,historical_regularizer,11.622301705828482,113760323,403266642,0.2820970324641927
+early,corrected_ABOP,O,positive_common_support,4.88174181797222,10384394,403266642,0.025750689292073914
+early,historical,A,historical_regularizer,1760824272.0101247,113760323,405639740,0.28044669144103085
+early,historical,B,historical_regularizer,10.967736923664003,113760323,405639740,0.28044669144103085

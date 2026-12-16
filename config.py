@@ -16,6 +16,8 @@ BASE_DIR = Path(__file__).resolve().parent
 
 # Directory containing edge feature parquet files
 LOCAL_PAPER_DATA = BASE_DIR.parent.parent / "moltbook_project"
+if (BASE_DIR / "materials" / "historical").is_dir():
+    LOCAL_PAPER_DATA = BASE_DIR / "materials" / "historical"
 DATA_DIR = os.getenv(
     "MOLTBOOK_DATA_DIR",
     str(LOCAL_PAPER_DATA) if LOCAL_PAPER_DATA.exists() else "PATH_TO_DATA_DIRECTORY",

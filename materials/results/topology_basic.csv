@@ -1,0 +1,5 @@
+phase,population,nodes,edges,unique_directed_edges,weak_components,giant_weak_nodes,giant_weak_share,reciprocal_dyads,self_loop_dyads
+early,historical,20141,140288,140048,139,19884,0.9872399582940271,5343,1582
+early,clean,20082,138466,138466,80,19884,0.9901404242605318,5343,0
+development,historical,20102,437238,425616,63,20026,0.996219281663516,46441,5969
+development,clean,19804,419127,419127,11,19783,0.9989396081599676,46441,0

@@ -1,0 +1,55 @@
+{
+  "root": 20261201,
+  "leiden": 72321,
+  "phase_index": {
+    "early": 0,
+    "development": 1
+  },
+  "placebo_seed_sequence": [
+    "root",
+    "phase_index",
+    "draw"
+  ],
+  "trial_seed_sequence": [
+    "root",
+    41,
+    "trial"
+  ],
+  "structural_seed_sequence": [
+    "root",
+    52,
+    "phase_index",
+    "draw"
+  ],
+  "structural_weight_shuffle": [
+    "structural_seed",
+    19
+  ],
+  "qap": [
+    "root",
+    60,
+    "phase_index"
+  ],
+  "historical_qap": [
+    "root",
+    61,
+    "phase_index"
+  ],
+  "path_sources": [
+    "root",
+    30
+  ],
+  "homophily": [
+    "root",
+    81
+  ],
+  "anisotropy": [
+    "root",
+    71
+  ],
+  "historical_cascade": [
+    "root",
+    42,
+    "trial"
+  ]
+}
