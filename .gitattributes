@@ -1,2 +1,3 @@
 # Preserve the bytes of the deposited data and result snapshots.
 materials/** -text
+analysis/** -text

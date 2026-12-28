@@ -1,0 +1,5 @@
+{
+  "tokenizer_class": "Qwen2Tokenizer",
+  "model_max_length": 131072,
+  "add_bos_token": false
+}

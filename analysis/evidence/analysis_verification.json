@@ -1,0 +1,124 @@
+{
+  "scripts_run": [
+    "sscr_checks.py",
+    "exact_quantities.py",
+    "community_quantities.py",
+    "two_answers.py",
+    "closed_form_audit.py"
+  ],
+  "supplied_summary_files": [
+    "similarity_spread.csv"
+  ],
+  "source_sha256": {
+    "sscr_checks.py": "3372d4076ce4e9f9b92513854a5fbc5f81765e9790aa4c0e0576e33c4b9294d3",
+    "exact_quantities.py": "b9ceeb080f3dee16c7af8aee785f528da447cea2c5531ea6451afd71178f09d1",
+    "community_quantities.py": "bd5d8511118bfa557418f9f8fa67db83fbd44ac12af9257e5d59e3580abfa730",
+    "two_answers.py": "abc73f44829296b1e2a2e4cb6d69b09c325594b6399827d68ce49bce7c0d963b",
+    "closed_form_audit.py": "b6c144ac949884b0f95bb38321501b644e5a16a203c664240168ef2515788e73",
+    "audit_hybrid_weights.py": "ceba455963497b89b2783919061b76bab39e992f6af53eddcc80d22a459d93a2",
+    "make_figures.py": "338094270d8aa4963f761b73935de7059629014349b2e451efdfe0ec8b5a7812"
+  },
+  "checks": [
+    {
+      "file": "activity_stratified_placebo.csv",
+      "rows": 32,
+      "status": "passed"
+    },
+    {
+      "file": "closed_form_audit.csv",
+      "rows": 10,
+      "status": "passed"
+    },
+    {
+      "file": "conditional_similarity_difference.csv",
+      "rows": 10,
+      "status": "passed"
+    },
+    {
+      "file": "descriptive.csv",
+      "rows": 2,
+      "status": "passed"
+    },
+    {
+      "file": "limits_of_text.csv",
+      "rows": 2,
+      "status": "passed"
+    },
+    {
+      "file": "positive_baseline.csv",
+      "rows": 16,
+      "status": "passed"
+    },
+    {
+      "file": "similarity_within_communities.csv",
+      "rows": 10,
+      "status": "passed"
+    },
+    {
+      "file": "two_answers.csv",
+      "rows": 6,
+      "status": "passed"
+    },
+    {
+      "file": "weight_between_communities.csv",
+      "rows": 6,
+      "status": "passed"
+    },
+    {
+      "file": "weight_reassignment.csv",
+      "rows": 2,
+      "status": "passed"
+    }
+  ],
+  "similarity_spread_source_check": "passed",
+  "figures_generated": true,
+  "figure_generation_command": "python output/sscr_analysis/analysis/make_figures.py .",
+  "figure_generation_interpreter": "Python 3.13.7 with Matplotlib 3.10.9",
+  "figures": [
+    {
+      "file": "figures/Figure1_average_of_two.pdf",
+      "sha256": "cc540184400d4ff75dd504adcac4c2574e59ca8025c4c6537297a25f0e6f9093"
+    },
+    {
+      "file": "figures/Figure2_communities_and_similarity.pdf",
+      "sha256": "51eca2bdf9b2f985527ab07c650f160865e16f3df1df5216ab2b8f6b3c616d1e"
+    },
+    {
+      "file": "supplement_figures/FigureS1_degree_distributions.pdf",
+      "sha256": "6f3262d5300f486305408e32d33a8fbf4a125d33be82cea637387b93589dced4"
+    },
+    {
+      "file": "supplement_figures/FigureS2_mixture_weights.pdf",
+      "sha256": "9d7c6d4eda4f90b52fe5f68c1663982ccc51ed569035dc39170eb6b5f8d51bdb"
+    },
+    {
+      "file": "supplement_figures/FigureS3_matched_windows.pdf",
+      "sha256": "c44206e499ad28f21e05ad61f4f78def6d729e0905f9bfa05185780ef7ca48ba"
+    },
+    {
+      "file": "supplement_figures/FigureS4_partition_design.pdf",
+      "sha256": "f81cb5e20d23fd5dbe892184f68efa791c48458ae4d58de9900cc6f4300e1da6"
+    },
+    {
+      "file": "supplement_figures/FigureS5_centrality_agreement.pdf",
+      "sha256": "4f64ead0aa1380733236be6eaf68600726a30ac7c5bde312101260cdad9c8a4b"
+    },
+    {
+      "file": "supplement_figures/FigureS6_clustering_core.pdf",
+      "sha256": "590f486dd3e16de626e21a22bb5420c3a07a627c5aa6aff6f8a3c5f1a616fee3"
+    },
+    {
+      "file": "supplement_figures/FigureS7_diffusion.pdf",
+      "sha256": "444a6e097eb8ce640c719b65c0f676cd3746cac0954ba3ef1003c4c69f1392d9"
+    },
+    {
+      "file": "supplement_figures/FigureS8_structural_null.pdf",
+      "sha256": "2f46f7c3b8a7f1a7060649e1aa452cda6944ad1063accd4e0b1366f12a1f025a"
+    },
+    {
+      "file": "supplement_figures/FigureS9_weighted_paths.pdf",
+      "sha256": "edeee493b3bfc0d8820ec70d3577ea1a72aaf476397559d5aae9695071d24a3e"
+    }
+  ],
+  "total_placebo_draws": 1200
+}

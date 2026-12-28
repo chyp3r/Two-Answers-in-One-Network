@@ -1,0 +1,12 @@
+{
+  "text_embeddings": "moltbook_bge_m3_embeddings/text_level/text_embeddings_all.npy",
+  "index_dir": "moltbook_bge_m3_embeddings/text_level/text_embedding_index_all_parts",
+  "n_agents": 162258,
+  "embedding_dim": 1024,
+  "total_text_rows_indexed": 1753446,
+  "phase": "bge_m3 agent embeddings: early",
+  "start_at": null,
+  "end_at": "2026-02-22T00:00:00+00:00",
+  "agent_embeddings_path": "moltbook_bge_m3_embeddings/agent_level/agent_embeddings_early.npy",
+  "agent_index_path": "moltbook_bge_m3_embeddings/agent_level/agent_embedding_index_early.parquet"
+}

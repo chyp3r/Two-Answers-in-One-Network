@@ -1,0 +1,78 @@
+{
+  "source_archive": "Social Science Computer Review-20261228T172624Z-1-001.zip",
+  "nested_package_matches": true,
+  "files": [
+    {
+      "file": "audit_hybrid_weights.py",
+      "sha256": "ceba455963497b89b2783919061b76bab39e992f6af53eddcc80d22a459d93a2"
+    },
+    {
+      "file": "closed_form_audit.py",
+      "sha256": "b6c144ac949884b0f95bb38321501b644e5a16a203c664240168ef2515788e73"
+    },
+    {
+      "file": "community_quantities.py",
+      "sha256": "bd5d8511118bfa557418f9f8fa67db83fbd44ac12af9257e5d59e3580abfa730"
+    },
+    {
+      "file": "exact_quantities.py",
+      "sha256": "b9ceeb080f3dee16c7af8aee785f528da447cea2c5531ea6451afd71178f09d1"
+    },
+    {
+      "file": "make_figures.py",
+      "sha256": "338094270d8aa4963f761b73935de7059629014349b2e451efdfe0ec8b5a7812"
+    },
+    {
+      "file": "results/activity_stratified_placebo.csv",
+      "sha256": "3403ab5056834aa394799acabd6a6486ce4b05e3a7571f43505e813f75b57589"
+    },
+    {
+      "file": "results/closed_form_audit.csv",
+      "sha256": "fc2d63687b24fbcebcdd84efc3ecca7efb537617487f8072b04d33c54886d556"
+    },
+    {
+      "file": "results/conditional_similarity_difference.csv",
+      "sha256": "8c7dcbb7ae5313c06fee4130a1017f18b00aa2e2ea8898ed5184ef9bfa8981c9"
+    },
+    {
+      "file": "results/descriptive.csv",
+      "sha256": "3afe42ba64b5de0709907bae330e2401c75dfdd85f66f3cb8cbd47ecbb0d7e0e"
+    },
+    {
+      "file": "results/limits_of_text.csv",
+      "sha256": "12543d745babbd003135fedc4000a602e5f818dd45f74214f64ac744cedd7a5c"
+    },
+    {
+      "file": "results/positive_baseline.csv",
+      "sha256": "9cd8a6084ecfaff169b8ebd36494a0e964b64ff2168c2e2f656577c19d092040"
+    },
+    {
+      "file": "results/similarity_spread.csv",
+      "sha256": "7f11be621b36a706af8fb2614d7d6b6645f3924305c9693d7f045e45e7c221be"
+    },
+    {
+      "file": "results/similarity_within_communities.csv",
+      "sha256": "39aa857a9e337237bdc240d48f4f72bfdbcbe16c25402d97e872953caae76074"
+    },
+    {
+      "file": "results/two_answers.csv",
+      "sha256": "32bc93f22dc64367b91ac9aa561f807462f048967faa857c11af30f487ac7ad6"
+    },
+    {
+      "file": "results/weight_between_communities.csv",
+      "sha256": "c145862c010d69f9680fb5dfdad8edb6b5ef27e8a9f3d5875b3fbb35eea9fe43"
+    },
+    {
+      "file": "results/weight_reassignment.csv",
+      "sha256": "e936d71d3badd7be7f9c510c17118e5ce37973c0028d8cde191bf473d82817f3"
+    },
+    {
+      "file": "sscr_checks.py",
+      "sha256": "3372d4076ce4e9f9b92513854a5fbc5f81765e9790aa4c0e0576e33c4b9294d3"
+    },
+    {
+      "file": "two_answers.py",
+      "sha256": "abc73f44829296b1e2a2e4cb6d69b09c325594b6399827d68ce49bce7c0d963b"
+    }
+  ]
+}

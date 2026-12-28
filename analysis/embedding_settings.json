@@ -1,0 +1,57 @@
+{
+  "models": [
+    {
+      "encoder": "Qwen3",
+      "model_name": "Qwen/Qwen3-Embedding-0.6B",
+      "max_sequence_length": 512,
+      "text_prefix": "",
+      "embedding_dimension": 1024,
+      "text_rows": 4373925,
+      "min_text_characters_after_strip": 3,
+      "text_normalization": "L2 requested by normalize_embeddings=True before float32 storage",
+      "pooling": [
+        "pooling_mode_lasttoken"
+      ],
+      "agent_pooling": "unweighted arithmetic mean within phase, followed by L2 normalization",
+      "available_cached_model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "historical_revision_pinned_in_run_log": false,
+      "run_summary": "evidence/Qwen3/embedding_run_summary_qwen3_06b.json"
+    },
+    {
+      "encoder": "E5",
+      "model_name": "intfloat/multilingual-e5-large",
+      "max_sequence_length": 512,
+      "text_prefix": "query: ",
+      "embedding_dimension": 1024,
+      "text_rows": 4373925,
+      "min_text_characters_after_strip": 3,
+      "text_normalization": "L2 requested by normalize_embeddings=True before float32 storage",
+      "pooling": [
+        "pooling_mode_mean_tokens"
+      ],
+      "agent_pooling": "unweighted arithmetic mean within phase, followed by L2 normalization",
+      "available_cached_model_revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+      "historical_revision_pinned_in_run_log": false,
+      "run_summary": "evidence/E5/embedding_run_summary.json"
+    },
+    {
+      "encoder": "BGE-M3",
+      "model_name": "BAAI/bge-m3",
+      "max_sequence_length": 512,
+      "text_prefix": "",
+      "embedding_dimension": 1024,
+      "text_rows": 4373925,
+      "min_text_characters_after_strip": 3,
+      "text_normalization": "L2 requested by normalize_embeddings=True before float32 storage",
+      "pooling": [
+        "pooling_mode_cls_token"
+      ],
+      "agent_pooling": "unweighted arithmetic mean within phase, followed by L2 normalization",
+      "available_cached_model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "historical_revision_pinned_in_run_log": false,
+      "run_summary": "evidence/BGE-M3/embedding_run_summary.json"
+    }
+  ],
+  "phase_boundary_utc": "2026-02-22T00:00:00Z",
+  "historical_provenance_limit": "Run summaries record model names and sequence limits, but do not pin model revisions or package versions. Cached configurations describe the locally available snapshots."
+}

@@ -34,6 +34,7 @@ estimates also depend on the observation window and crawl coverage.
 
 | Location | Contents |
 | --- | --- |
+| [`analysis/`](analysis/) | Final SSCR analysis scripts, submitted result tables, reproduction checks, and documented text embedding settings |
 | [`semantic_decomposition/`](semantic_decomposition/) | Models O and P, dyad-level placebo, Holm correction, and robustness analyses |
 | [`materials/results/canonical_edges_early.parquet`](materials/results/canonical_edges_early.parquet) and [`materials/results/canonical_edges_development.parquet`](materials/results/canonical_edges_development.parquet) | Cleaned directed edge lists with raw counts, normalized frequency, and cosine |
 | [`materials/results/decomposition_primary.csv`](materials/results/decomposition_primary.csv), [`decomposition_all_metrics.csv`](materials/results/decomposition_all_metrics.csv), and [`placebo_distributions.csv`](materials/results/placebo_distributions.csv) | Primary estimates, all metrics, and individual placebo draws |

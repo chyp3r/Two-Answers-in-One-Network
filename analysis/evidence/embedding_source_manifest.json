@@ -1,0 +1,22 @@
+[
+  {
+    "file": "embedding/_pipeline_utils.py",
+    "archived_source_sha256": "a7c125de8425fb3bfdc6971ee6a3ba3a6fb899eaf0d435f2d9faf66ba6a9f6a4"
+  },
+  {
+    "file": "embedding/01_build_embedding_inputs_parts.py",
+    "archived_source_sha256": "d6f259a6cd5cd6170db800043fe339fd1f4c686cae14f063d671c6d98ce8e8cf"
+  },
+  {
+    "file": "embedding/04_embed_all_texts_qwen_memmap.py",
+    "archived_source_sha256": "996b6ba2fcae7c7056d03bd76a08f5d9be8774c606fc0d78565d2a49a6ec486b"
+  },
+  {
+    "file": "embedding/04_embed_all_texts_robustness_memmap.py",
+    "archived_source_sha256": "2bab7308e03332d6602121b53e9069b00cf5ca7c0d98256bd2d1ece6b8415652"
+  },
+  {
+    "file": "embedding/05_build_agent_embeddings_from_text_embeddings.py",
+    "archived_source_sha256": "f1934143b2776c003d3f2784df47bbaf1052416b8911e334a3251de86106a597"
+  }
+]

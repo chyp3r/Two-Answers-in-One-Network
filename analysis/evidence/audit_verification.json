@@ -1,0 +1,14 @@
+{
+  "phases": [
+    {
+      "phase": "early",
+      "standalone_audit": "passed"
+    },
+    {
+      "phase": "development",
+      "standalone_audit": "passed"
+    }
+  ],
+  "invalid_inputs_rejected": 8,
+  "repository_tests_passed": 15
+}

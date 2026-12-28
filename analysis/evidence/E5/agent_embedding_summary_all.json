@@ -1,0 +1,12 @@
+{
+  "text_embeddings": "moltbook_e5_embeddings/text_level/text_embeddings_all.npy",
+  "index_dir": "moltbook_e5_embeddings/text_level/text_embedding_index_all_parts",
+  "n_agents": 178495,
+  "embedding_dim": 1024,
+  "total_text_rows_indexed": 4373925,
+  "phase": "e5_large agent embeddings: all",
+  "start_at": null,
+  "end_at": null,
+  "agent_embeddings_path": "moltbook_e5_embeddings/agent_level/agent_embeddings_all.npy",
+  "agent_index_path": "moltbook_e5_embeddings/agent_level/agent_embedding_index_all.parquet"
+}

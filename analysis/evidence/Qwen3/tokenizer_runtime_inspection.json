@@ -1,0 +1,8 @@
+{
+  "inspection": "current cached tokenizer, loaded locally with AutoTokenizer",
+  "truncation_side": "right",
+  "padding_side": "right",
+  "model_max_length": 131072,
+  "run_max_seq_length_override": 512,
+  "historical_tokenizer_sides_logged": false
+}

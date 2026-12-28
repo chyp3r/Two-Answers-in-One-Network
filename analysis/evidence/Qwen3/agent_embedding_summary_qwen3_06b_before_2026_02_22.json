@@ -1,0 +1,12 @@
+{
+  "text_embeddings": "moltbook_qwen_embeddings/text_level/text_embeddings_qwen3_06b_all.npy",
+  "index_dir": "moltbook_qwen_embeddings/text_level/text_embedding_index_qwen3_06b_all_parts",
+  "n_agents": 162258,
+  "embedding_dim": 1024,
+  "total_text_rows_indexed": 1753446,
+  "phase": "before_2026_02_22",
+  "start_at": null,
+  "end_at": "2026-02-22T00:00:00+00:00",
+  "agent_embeddings_path": "moltbook_qwen_embeddings/agent_level/agent_embeddings_qwen3_06b_before_2026_02_22.npy",
+  "agent_index_path": "moltbook_qwen_embeddings/agent_level/agent_embedding_index_qwen3_06b_before_2026_02_22.parquet"
+}

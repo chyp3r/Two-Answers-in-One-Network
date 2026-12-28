@@ -1,0 +1,7 @@
+{
+  "minimum_length_characters": 3,
+  "strips_whitespace": true,
+  "rejects_missing_author": true,
+  "rejects_invalid_timestamp": true,
+  "status": "passed"
+}

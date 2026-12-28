@@ -1,0 +1,19 @@
+% Proposed addition to Supplement S1, following the implementation paragraph.
+% Historical model revisions and tokenizer-side defaults were not logged.
+% The supporting provenance is documented in analysis/EMBEDDING_SETTINGS.md.
+\paragraph{Text embedding settings.}
+Before embedding, we stripped surrounding whitespace, removed records with
+missing author identifiers or invalid timestamps, and retained texts of at
+least three characters. The resulting input contained 4,373,925 texts.
+We encoded each retained text with a maximum sequence length of 512 tokens.
+The Qwen3-Embedding-0.6B configuration uses last-token pooling,
+multilingual-E5-large uses mean pooling, and BGE-M3 uses CLS-token pooling.
+For E5 we prepended \texttt{query: } to each text. Qwen3 and BGE-M3 received
+no additional text prefix. Encoding requested L2-normalised embeddings,
+which were stored as 1,024-dimensional float32 vectors. For each account
+and phase, we took the unweighted arithmetic mean of its retained text
+vectors and L2-normalised that mean. The phase boundary was 22 February
+2026 at 00:00 UTC. Similarity was the cosine between the resulting account
+vectors. The deposited code includes the preparation, encoding and
+aggregation scripts, the recorded run settings and the cached pooling
+configurations. Historical run summaries did not pin model revision hashes.
