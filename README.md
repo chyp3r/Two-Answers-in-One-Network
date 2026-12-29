@@ -1,5 +1,5 @@
 
-# Two Answers in One Network:
+# Two Answers in One Network
 
 Code and research data for the revised Moltbook reply-network analysis by
 Gökdeniz Kuruca, Sude Yıldırım, and Engin Demir. The revision compares frequency
